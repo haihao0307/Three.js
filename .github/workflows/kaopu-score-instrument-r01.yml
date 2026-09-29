@@ -1,0 +1,14 @@
+name: Archived KAOPU bootstrap - not a release
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  migrated:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Stop obsolete deployment path
+        run: |
+          echo 'This bootstrap is archived, not a release or a browser QA success.'
+          echo 'Continue in haihao0307/guilin-dem-pipeline @ work/kaopu-score-instrument-r01-20260929.'
+          exit 1
